@@ -12,8 +12,8 @@ export default function HeroSection(): React.JSX.Element {
         <SectionErrorBoundary name="hero">
               <HeroOverlayMarquee
         tag="인천 구월동의 신선한 참복 요리 전문점"
-        title="복마중 (福磨中)"
-        description="깊은 바다의 품격, 정성으로 빚어낸 참복 요리의 진수를 경험해보세요."
+        title="복마중 "
+        description="맛 "
         primaryButton={{
             text: "메뉴 보기",        href: "#products"}}
         secondaryButton={{
