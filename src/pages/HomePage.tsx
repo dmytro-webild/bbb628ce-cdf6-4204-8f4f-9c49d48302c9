@@ -55,7 +55,7 @@ export default function HomePage() {
         {
           title: "복지리",          description: "맑고 개운한 복지리 ₩13,000",          href: "#",          imageSrc: "http://img.b2bpic.net/free-photo/salmon-tuna-tartar_74190-5884.jpg"},
         {
-          title: "자연산 참복지리",          description: "진하고 깊은 자연산 참복 ₩25,000",          href: "#",          imageSrc: "http://img.b2bpic.net/free-photo/nigiri-sushi_74190-5926.jpg"},
+          title: "자연산 참복지리",          description: "진하고 깊은 자연산 참복 ₩25,000",          href: "#",          imageSrc: "https://storage.googleapis.com/webild/users/user_3F8MF5MZ5xbEtL0ujm80wUQyVf0/uploaded-1781524473167-49t6u6h1.png"},
         {
           title: "활복지리",          description: "살아있는 신선한 참복 ₩40,000",          href: "#",          imageSrc: "http://img.b2bpic.net/free-photo/fish-salad-salmon-cucumber-apple-mashed-avocado-side-view_141793-3725.jpg"},
         {
