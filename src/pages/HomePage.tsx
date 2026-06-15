@@ -32,7 +32,7 @@ export default function HomePage() {
           text: "개별 룸 완비",          icon: Shield,
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/dining-food-fish-pink-green_1203-4276.jpg"
+      imageSrc="https://storage.googleapis.com/webild/users/user_3F8MF5MZ5xbEtL0ujm80wUQyVf0/uploaded-1781524391799-ygn90a2z.png"
     />
     </SectionErrorBoundary>
   </div>
