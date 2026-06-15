@@ -11,7 +11,7 @@ export default function ContactSection(): React.JSX.Element {
         <SectionErrorBoundary name="contact">
               <ContactCta
           tag="예약 문의"
-          text="인천 남동구 구월동, 정성을 다하는 복마중에서 특별한 시간을 예약하세요."
+          text=" "
           primaryButton={{
             text: "전화 예약 문의",        href: "tel:0100000000"}}
           secondaryButton={{
