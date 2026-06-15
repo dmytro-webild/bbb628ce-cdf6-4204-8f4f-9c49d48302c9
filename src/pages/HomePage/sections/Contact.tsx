@@ -10,13 +10,12 @@ export default function ContactSection(): React.JSX.Element {
     <div id="contact" data-section="contact">
         <SectionErrorBoundary name="contact">
               <ContactCta
-          tag="예약 문의"
-          text=" "
-          primaryButton={{
-            text: "전화 예약 문의",        href: "tel:0100000000"}}
-          secondaryButton={{
+        tag="예약 문의"
+        text="032-427-8088"
+        primaryButton={{"text":"전화 예약 문의","href":"tel:032-427-8088"}}
+        secondaryButton={{
             text: "위치 확인",        href: "#"}}
-        />
+      />
         </SectionErrorBoundary>
       </div>
   );
