@@ -167,6 +167,7 @@ export default function HomePage() {
           <TestimonialMarqueeOverlayCards
       tag="고객 후기"
       title="소중한 고객님의 리뷰"
+      description="저희 매장을 방문해주신 고객님들의 생생한 후기를 확인해보세요."
       testimonials={[
         {
           name: "김영수",
@@ -211,7 +212,9 @@ export default function HomePage() {
   <div id="faq" data-section="faq">
     <SectionErrorBoundary name="faq">
           <FaqSimple
+      tag="FAQ"
       title="자주 묻는 질문"
+      description="고객님들께서 자주 문의하시는 질문과 답변입니다."
       items={[
         {
           question: "예약은 어떻게 하나요?",
